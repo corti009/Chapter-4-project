@@ -3,6 +3,7 @@
 #include <limits>
 #include <cmath>
 
+
 int main() {
     double packageWeight;
     double shippingDistance;
